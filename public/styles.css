@@ -580,7 +580,8 @@ img, video { display: block; max-width: 100%; }
     min-height: 56px;
     gap: 0 .75rem;
   }
-  .nav .brand svg { width: 62px; height: 40px; }
+  .nav .brand svg { width: auto; height: 36px; }
+  .subpage .nav .brand svg { height: 30px; }
   .nav-links li:first-child,
   body:not(.subpage) .nav-links { display: none; }
   .hero-actions { gap: .4rem; }
@@ -597,4 +598,5 @@ img, video { display: block; max-width: 100%; }
 
 @media (max-width: 350px) {
   .nav { gap: 0 .5rem; }
+  .subpage .nav .brand svg { height: 24px; }
 }
