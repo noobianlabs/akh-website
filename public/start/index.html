@@ -6,22 +6,37 @@
   <meta name="description" content="Bring a project to the Akh pilot, or set up Akh on your computer with an invitation to the source repository.">
   <title>Get started with Akh</title>
   <link rel="icon" type="image/svg+xml" href="/assets/akh.svg">
+  <meta name="color-scheme" content="dark light">
+  <script src="/theme.js"></script>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body class="subpage">
+  <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
     <nav class="wrap nav" aria-label="Main navigation">
-      <a class="brand" href="/"><img src="/assets/akh.svg" width="32" height="32" alt=""> Akh</a>
-      <a href="/#pilot">Request pilot access</a>
+      <a class="brand" href="/"><img src="/assets/akh.svg" width="36" height="36" alt=""> Akh</a>
+      <ul class="nav-links">
+        <li><a href="/#demo">Demo</a></li>
+        <li><a href="/#pilot">Hosted pilot</a></li>
+      </ul>
+      <div class="theme-control" role="group" aria-label="Color theme" hidden>
+        <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
+        <button type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+      </div>
     </nav>
   </header>
-  <main class="wrap guide" id="main">
-    <h1>Get started with Akh</h1>
+  <main class="wrap guide" id="main" tabindex="-1">
+    <p class="section-label">Getting started</p>
+    <h1>Start with one change you can check.</h1>
     <p>Pick one piece of work you can check yourself. A change to a storefront, a first pass at a brief, or a review of a file all make good first assignments.</p>
+    <nav class="guide-links" aria-label="Setup options">
+      <a href="#local">Jump to local setup <span aria-hidden="true">↓</span></a>
+      <a href="#pilot">Read about the hosted pilot <span aria-hidden="true">↓</span></a>
+    </nav>
     <section aria-labelledby="pilot">
       <h2 id="pilot">Bring a project to the pilot</h2>
-      <p>Tell us what you work on, what you’d like an assistant to do first, and where we can reach you about access.</p>
-      <a class="button" href="/#pilot">Request pilot access</a>
+      <p>Apply to try a private workspace hosted by Akh. Tell us what you’re working on, what you’d like an akh to do first, and where we can reach you. Applying is free.</p>
+      <a class="button" href="/#pilot">Apply for the hosted pilot</a>
     </section>
     <section aria-labelledby="local">
       <h2 id="local">Run Akh on your computer</h2>

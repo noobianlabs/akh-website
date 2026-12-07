@@ -4,20 +4,31 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Pilot request received · Akh</title>
+  <title>Pilot application received · Akh</title>
   <link rel="icon" type="image/svg+xml" href="/assets/akh.svg">
+  <meta name="color-scheme" content="dark light">
+  <script src="/theme.js"></script>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body class="subpage">
+  <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
     <nav class="wrap nav" aria-label="Main navigation">
-      <a class="brand" href="/"><img src="/assets/akh.svg" width="32" height="32" alt=""> Akh</a>
-      <a href="/start/">Getting started</a>
+      <a class="brand" href="/"><img src="/assets/akh.svg" width="36" height="36" alt=""> Akh</a>
+      <ul class="nav-links">
+        <li><a href="/#demo">Demo</a></li>
+        <li><a href="/start/">Local setup</a></li>
+      </ul>
+      <div class="theme-control" role="group" aria-label="Color theme" hidden>
+        <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
+        <button type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+      </div>
     </nav>
   </header>
-  <main class="wrap guide" id="main">
-    <h1>Pilot request received.</h1>
-    <p>Thanks for telling us about your project. If there’s a pilot opening that fits, the Akh team will reach out at the email address you shared to discuss access and your first assignment.</p>
+  <main class="wrap guide confirmation" id="main" tabindex="-1">
+    <p class="section-label">Hosted pilot</p>
+    <h1>Application received.</h1>
+    <p>Thanks for telling us about your project. If there’s a pilot opening that fits, we’ll email you to discuss access and your first assignment.</p>
     <a class="button" href="/">Back to Akh</a>
   </main>
 </body>
