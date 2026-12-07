@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akh — A workspace for your circle of AI assistants</title>
+  <meta name="description" content="Akh is a local-first workspace where you give each AI assistant a role and connect your own models and tools.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Akh — A workspace for your circle of AI assistants">
+  <meta property="og:description" content="Give each assistant a role and connect the models and tools you want it to use.">
+  <meta property="og:image" content="https://akh-workspace.netlify.app/assets/social.jpg">
+  <meta property="og:url" content="https://akh-workspace.netlify.app/">
+  <meta property="og:image:alt" content="Akh’s illustrated Pocket World workshop">
+  <link rel="canonical" href="https://akh-workspace.netlify.app/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/akh.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a class="wordmark" href="/">
+          <img src="/assets/akh.svg" alt="" width="32" height="32">
+          <span>Akh</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#demo">Demo</a></li>
+          <li><a href="/start/">Getting started</a></li>
+          <li><a class="nav-cta" href="#pilot">Get access <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Your own circle<br>of <em>AI assistants.</em></h1>
+        <p>Give each assistant a role, a model, and the tools for the job. Work together in one local-first workspace and pick up the conversation on your paired iPhone.</p>
+        <div class="hero-actions">
+          <a class="button" href="#pilot">Request pilot access</a>
+          <a class="button secondary" href="#demo"><span class="play" aria-hidden="true">▷</span> Watch the demo</a>
+        </div>
+      </div>
+      <figure class="hero-scene">
+        <div class="scene-bar"><span class="scene-mark" aria-hidden="true">✳</span> Inside Akh <span class="scene-type">Workspace</span></div>
+        <a class="scene-screen" href="/assets/workspace.jpg" aria-label="Open full-size screenshot of the Studio assistant in Akh"><img src="/assets/workspace.jpg" alt="Akh’s Studio assistant helps plan a design review, with the writing and research assistants in the sidebar." width="1800" height="1125"></a>
+        <figcaption>Studio <span aria-hidden="true">/</span> A project review in Akh</figcaption>
+      </figure>
+    </section>
+
+    <section id="demo" class="demo dark" aria-labelledby="demo-title">
+      <div class="wrap">
+        <div class="demo-copy">
+          <p class="kicker">Bagoga Scents <span aria-hidden="true">/</span> Product demo</p>
+          <h2 id="demo-title">Two bottles, <br><em>one small fix.</em></h2>
+          <p>A shop owner needs customers to tell two roll-on sizes apart. Watch an Akh update the storefront, then see the owner try both options.</p>
+          <p class="film-meta">33 seconds <span aria-hidden="true">·</span> Silent recording</p>
+        </div>
+        <figure class="demo-media">
+          <video controls playsinline preload="none" poster="/assets/bagoga.jpg" aria-label="Bagoga storefront demo" aria-describedby="demo-caption">
+            <source src="/assets/bagoga.mp4" type="video/mp4">
+            <p><a href="/assets/bagoga.mp4">Download the Bagoga demo video</a></p>
+          </video>
+          <figcaption id="demo-caption">Made locally with DeepSeek. The 3 mL and 5 mL bottles get distinct illustrations and keep their original prices.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="start" class="start" aria-labelledby="start-title">
+      <div class="wrap">
+        <div class="start-copy"><h2 id="start-title">Bring your <br><em>first project.</em></h2>
+        <p>Start with one job you can check yourself.</p>
+        <a href="/start/">Read the getting-started guide <span aria-hidden="true">→</span></a>
+        <figure class="workshop"><img loading="lazy" width="900" height="288" src="/assets/workshop.png" alt="Three figures working together beside a tree and workshop"><figcaption>Pocket World grows as your assistants work.</figcaption></figure></div>
+        <ol class="steps">
+          <li><strong>Choose a piece of work.</strong><p>Bring a storefront edit, a brief to review, or a file that needs a second pair of eyes.</p></li>
+          <li><strong>Set up your assistant.</strong><p>Choose your own model, point the assistant at your project folder, and decide which tools it can use.</p></li>
+          <li><strong>Try the result yourself.</strong><p>Open a chat, describe what should change, and check the work. Keep the conversation for your next revision.</p></li>
+        </ol>
+
+      </div>
+    </section>
+
+    <section id="pilot" class="pilot" aria-labelledby="pilot-title">
+      <div class="wrap">
+        <div class="pilot-copy"><p class="kicker">Hosted pilot</p><h2 id="pilot-title">What would you <br>build <em>with Akh?</em></h2>
+        <p>Request an invitation to try a private hosted workspace with your own model account. Tell us the first job you’d give your assistant.</p>
+        <p>There’s no charge to apply. We’ll discuss availability and pricing before you decide to join.</p>
+        <a href="mailto:noobianlabs@gmail.com?subject=Akh%20pilot">Contact the team <span aria-hidden="true">↗</span></a></div>
+
+        <form class="pilot-form" name="pilot" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks/">
+          <input type="hidden" name="form-name" value="pilot">
+          <div hidden>
+            <label for="bot-field">Leave this field blank</label>
+            <input id="bot-field" name="bot-field" type="text" autocomplete="off">
+          </div>
+
+          <div class="form-field">
+            <label for="pilot-email">Email address</label>
+            <input id="pilot-email" name="email" type="email" autocomplete="email" required>
+          </div>
+
+          <div class="form-field">
+            <label for="pilot-project">What would you like to try?</label>
+            <p id="project-hint">One or two sentences, up to 500 characters. Leave out private information.</p>
+            <textarea id="pilot-project" name="project" rows="4" maxlength="500" aria-describedby="project-hint" required></textarea>
+          </div>
+
+          <p id="pilot-consent">By submitting, you agree that we may email you only about the Akh pilot.</p>
+          <button class="button" type="submit" aria-describedby="pilot-consent">Request pilot access</button>
+        </form>
+
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/akh.svg" width="28" height="28" alt=""> Akh</a>
+      <ul class="footer-links">
+        <li><a href="https://github.com/noobianlabs/akh-website">Website on GitHub ↗</a></li>
+        <li><a href="https://github.com/noobianlabs/akhbot">AkhBot on GitHub (invite only) ↗</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

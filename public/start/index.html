@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bring a project to the Akh pilot, or set up Akh on your computer with an invitation to the source repository.">
+  <title>Get started with Akh</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/akh.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="subpage">
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="/"><img src="/assets/akh.svg" width="32" height="32" alt=""> Akh</a>
+      <a href="/#pilot">Request pilot access</a>
+    </nav>
+  </header>
+  <main class="wrap guide" id="main">
+    <h1>Get started with Akh</h1>
+    <p>Pick one piece of work you can check yourself. A change to a storefront, a first pass at a brief, or a review of a file all make good first assignments.</p>
+    <section aria-labelledby="pilot">
+      <h2 id="pilot">Bring a project to the pilot</h2>
+      <p>Tell us what you work on, what you’d like an assistant to do first, and where we can reach you about access.</p>
+      <a class="button" href="/#pilot">Request pilot access</a>
+    </section>
+    <section aria-labelledby="local">
+      <h2 id="local">Run Akh on your computer</h2>
+      <p>This setup is for builders with access to the private AkhBot repository. You’ll need Git, Node.js 24 with Corepack, and a GitHub account that has accepted its invitation.</p>
+      <h3>Install the workspace</h3>
+      <p>Sign in to GitHub with your invited account, then run these commands in a terminal.</p>
+      <pre tabindex="0" aria-label="Install Akh commands"><code>git clone https://github.com/noobianlabs/akhbot.git
+cd akhbot
+corepack enable pnpm
+corepack pnpm install --frozen-lockfile
+(cd apps/akh-bot &amp;&amp; corepack pnpm install --frozen-lockfile)</code></pre>
+      <h3>Check the local host</h3>
+      <p>This command runs a scripted conversation in a temporary workspace. It prints <samp>AkhBot: Your local chat is working.</samp> and closes the host. You can run it before connecting a model.</p>
+      <pre tabindex="0" aria-label="Run the local host check"><code>node apps/akh-bot/scripts/first-chat.mjs</code></pre>
+      <h3>Open Akh and connect a model</h3>
+      <pre tabindex="0" aria-label="Start the local Akh app"><code>corepack pnpm exec turbo run dev --filter=@bb/akh-bot</code></pre>
+      <p>Keep the terminal running and open <a href="http://127.0.0.1:5299">Akh on your computer</a>. Choose your provider and sign in, or start Ollama with a downloaded model and choose <strong>Other ways to connect → Ollama → Add Ollama</strong>. Select your model in the picker.</p>
+      <h3>Give Akh its first assignment</h3>
+      <p>Choose <strong>New chat</strong>. Paste a few project notes and try “Pull out the decisions we made and the questions still open. Quote the line behind each one.” Check the reply against your notes, then tell Akh which question to tackle first.</p>
+      <p><a href="https://github.com/noobianlabs/akhbot">Open the private AkhBot repository on GitHub</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap"><a href="/">Back to Akh</a></div>
+  </footer>
+</body>
+</html>
