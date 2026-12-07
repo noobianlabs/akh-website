@@ -6,6 +6,6 @@ This repository contains the public site. Invited builders can access the [AkhBo
 
 ## Publishing
 
-Serve the contents of `public/` at the web root. There is no build step. On the linked Netlify project, publish with `netlify deploy --dir public --prod`. Enable form detection before deploying. Pilot applications appear in the project’s Forms inbox under `pilot`. The page also provides direct email contact.
+Serve the contents of `public/` at the web root. There is no build step. On the linked Netlify project, publish with `netlify deploy --dir public --prod`. Enable form detection before deploying. Pilot applications appear in the project’s Forms inbox under `pilot`. Review the spam view as well, especially for automated submissions. The page also provides direct email contact.
 
 The hosted pilot accepts inquiries. Payment details and provider credentials do not belong in the form.
