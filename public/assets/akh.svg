@@ -1,6 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <title>akh</title>
-  <rect width="512" height="512" rx="124" fill="#172922"/>
-  <path d="M137 345 256 134 375 345M183 265h146" fill="none" stroke="#f3f0e5" stroke-width="35" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="256" cy="346" r="19" fill="#c1d6b4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-labelledby="title">
+  <title id="title">Akh presenting a proof tile</title>
+  <style>
+    .ink { fill: #121212; }
+    @media (prefers-color-scheme: dark) { .ink { fill: #f2f2f0; } }
+  </style>
+  <g class="ink">
+    <path fill-rule="evenodd" d="M6 1h7l4 4v6l-4 3H6l-4-3V5Zm1 3L5 6v3.5L7 11h5l2-1.5V6l-2-2Z"/>
+    <path d="M8 15h4l2 3 8 1 7-2 2 1-2 3-6 2-8-1-1 1 5 3 1 2h3v3h-6l-1-4-4-2-3 6H2v-3h4l3-6Z"/>
+    <path d="M22 7h8v8h-8Z"/>
+  </g>
 </svg>

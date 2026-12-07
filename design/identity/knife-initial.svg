@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" role="img" aria-labelledby="title">
+  <title id="title">Akh knife-cut initial</title>
+  <style>
+    .ink { fill: #121212; }
+    @media (prefers-color-scheme: dark) { .ink { fill: #f2f2f0; } }
+  </style>
+  <path class="ink" fill-rule="evenodd" transform="translate(2.5 3)" d="M0 34 12 3 22 0 35 34H25l-2.2-6H11.5l-2.2 6ZM14 21h6.4L17.2 11Z"/>
+</svg>

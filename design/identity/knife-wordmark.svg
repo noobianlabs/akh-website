@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 48" width="124" height="48" role="img" aria-labelledby="title">
+  <title id="title">Akh knife-cut wordmark</title>
+  <style>
+    .ink { fill: #121212; }
+    @media (prefers-color-scheme: dark) { .ink { fill: #f2f2f0; } }
+  </style>
+  <g class="ink" transform="translate(6 7)">
+    <path fill-rule="evenodd" d="M0 34 12 3 22 0 35 34H25l-2.2-6H11.5l-2.2 6ZM14 21h6.4L17.2 11Z"/>
+    <path transform="translate(40)" d="M0 0h9v13L21 0h12L19 15l15 19H22L9 18v16H0Z"/>
+    <path transform="translate(80)" d="M0 0h9v12h12V3l9-3v34h-9V21H9v13H0Z"/>
+  </g>
+</svg>

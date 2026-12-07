@@ -94,13 +94,10 @@ img, video { display: block; max-width: 100%; }
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: .6rem;
+  min-height: 44px;
   margin-right: auto;
-  font-size: 1.5rem;
-  font-weight: 800;
-  letter-spacing: -.025em;
-  text-decoration: none;
 }
+.brand svg { display: block; }
 .nav-links, .footer-links {
   display: flex;
   flex-wrap: wrap;
@@ -583,6 +580,7 @@ img, video { display: block; max-width: 100%; }
     min-height: 56px;
     gap: 0 .75rem;
   }
+  .nav .brand svg { width: 62px; height: 40px; }
   .nav-links li:first-child,
   body:not(.subpage) .nav-links { display: none; }
   .hero-actions { gap: .4rem; }
@@ -599,6 +597,4 @@ img, video { display: block; max-width: 100%; }
 
 @media (max-width: 350px) {
   .nav { gap: 0 .5rem; }
-  .nav .brand { font-size: 1.25rem; }
-  .nav .brand img { width: 30px; height: 30px; }
 }

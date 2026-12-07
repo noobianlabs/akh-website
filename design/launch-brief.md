@@ -14,7 +14,7 @@ The previous release put an undersized workspace screenshot in a green frame nex
 | public/assets/bagoga.jpg | Approved 1600 × 784 poster from the recording. The product photograph fills roughly x665–1091 and y90–515. The size choices appear near x1143–1568 and y183–255. Use a focal crop when the whole screen is too small. |
 | public/assets/workspace.jpg | Genuine sample Studio conversation with writing and research assistants. It is separate from the Bagoga recording. |
 | public/assets/workshop.png | Actual Pocket World illustration. A workshop grows as a conversation accumulates successful tool actions or replies. Its progress is distinct from an owner verifying the result. |
-| public/assets/akh.svg | Existing Akh icon. Preserve its identity. |
+| design/identity/ | Original Akh logo studies and the studio’s chosen identity. Check the mark at favicon, navigation, and social sizes. |
 | public/assets/fonts/ | Bundled, licensed Archivo variable for the launch wordmark, display and body. The original type assets are also available. |
 
 ## Reference study
@@ -37,7 +37,7 @@ The [Clay composition](https://www.clay.com) uses tactile objects to make a tech
 
 ## Owner’s theme direction
 
-Lead with dark. Take the light and dark relationship from Bagoga Scents’ actual theme: charcoal #121212, raised #202020, bright ink #f2f2f0 and soft text #bbb; light stone #f6f6f4, near-black ink #121212, raised #f1f1f1, secondary ink #595959. Invert actionable surfaces, keep square geometry, bold sans headings and strong visible focus. Provide a clearly labeled light/dark switch that remembers an explicit choice across homepage, setup and confirmation. Keep the Akh mark and the Akh crew as the identity. Reinterpret the artwork so it belongs on the dark surface and also works in light.
+Lead with dark. Take the light and dark relationship from Bagoga Scents’ actual theme: charcoal #121212, raised #202020, bright ink #f2f2f0 and soft text #bbb; light stone #f6f6f4, near-black ink #121212, raised #f1f1f1, secondary ink #595959. Invert actionable surfaces, keep square geometry, bold sans headings and strong visible focus. Provide a clearly labeled light/dark switch that remembers an explicit choice across homepage, setup and confirmation. Use the studio’s monochrome identity with the Akh figures. Reinterpret the artwork so it belongs on the dark surface and also works in light.
 
 ## Casting and release review
 
@@ -52,3 +52,7 @@ The owner wants Akh to feel serious, bold, and open to the work each person choo
 An Akh is a little stick-figure bot whose posture, tools and actions can change with its assignment. Put one to work in the first screen. Give it a readable stance at each stage of a job. A figure leans to receive the request, braces to assemble a small object, and presents the result for a person to review. Connect the movement of the object to the movement of the hands. Give the visitor direct control over the stages, use short labels, and compose a finished still for each stage when reduced motion is enabled. Keep the owner and the project evidence in the composition. The illustrated example and the recorded project have distinct roles.
 
 The founder’s sample assignment is “Build me ClickAkh, our open-source take on Clicky.” Keep the product description in the founder’s terms. Treat it as a possible brief. The Bagoga Scents recording supplies the completed project evidence.
+
+## Logo direction
+
+The owner rejected the first green rounded-square A badge. Draw a monochrome identity that can sit directly on charcoal or light stone. The website’s logo spells Akh in Arabic, أخ. Shape the word right to left in Noto Kufi Arabic and preserve the hamza and the dot above kha. Set the Arabic word beside the little Akh handing back a piece of work. Review the lettering on its own and with the figure at the sizes a visitor sees. Keep simple silhouettes and open counters readable at 16 px. The website header, browser tab, and social artwork belong to the same identity.
