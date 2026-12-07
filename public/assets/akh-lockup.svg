@@ -7,9 +7,9 @@
       <path d="M22 7h8v8h-8Z"/>
     </g>
     <g id="english" transform="translate(38 9.33) scale(0.97)" aria-hidden="true">
-      <path fill-rule="evenodd" d="M0 22 8 0h6l8 22h-6l-1.3-4H7.2L6 22Zm8.7-8.5h4.6L11 6.6Z"/>
-      <path transform="translate(25)" d="M0 0h6v9l7.2-9h7L12 10l9 12h-7L6 11v11H0Z"/>
-      <path transform="translate(49)" d="M0 0h6v8h9V0h6v22h-6v-8H6v8H0Z"/>
+      <path fill-rule="evenodd" d="M0 22 3.4 15.4H1.2L2.7 12h2L8.5 0h6.7l8.6 22h-6.3l-1.8-4.8h-8L6.2 22ZM8.8 12.7H15l-3.2-7.4Z"/>
+      <path transform="translate(27)" d="M0 0h5.8v10L18 0h3.4L13 9.3l9.4 9.7.6 3h-7.6l-7-8.5-2.6 2V22H0Z"/>
+      <path transform="translate(53)" d="M.8 0H7l-.8 8.3h10.2L15.5 0H22l-.8 8.3H24l-1 5.5h-1.8l1 8.2h-6.7l.9-8.2H6.2L7 22H.5l1-8.2H0l.6-5.5h1Z"/>
     </g>
     <g id="arabic" transform="translate(82 -2)" aria-hidden="true">
       <path d="M43.569,13.504Q42.666,13.504 42.138,12.930Q41.610,12.356 41.610,11.398Q41.610,10.405 42.121,9.848Q42.631,9.292 43.569,9.292Q44.471,9.292 44.986,9.845Q45.500,10.398 45.500,11.398Q45.500,12.370 44.972,12.937Q44.443,13.504 43.569,13.504Z"/>
