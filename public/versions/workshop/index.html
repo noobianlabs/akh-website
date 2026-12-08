@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Give a circle of AI akhs a job on your project. Watch a real storefront edit and see how the owner checked it.">
+  <title>Akh Workshop — Give your project a crew</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/akh-handoff-198bd28a.svg">
+  <link rel="preload" href="/assets/fonts/archivo-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="./workshop.css">
+</head>
+<body class="workshop-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="wrap nav ws-nav" aria-label="Main navigation">
+      <a class="brand" href="/" aria-label="Akh">
+        <svg width="150" height="40" viewBox="0 0 150 40" fill="currentColor" aria-hidden="true" focusable="false"><use href="/assets/akh-lockup.svg#lockup"></use></svg>
+      </a>
+      <a class="ws-nav-link" href="#assignment">See a real assignment</a>
+      <div class="theme-control" role="group" aria-label="Color theme" hidden>
+        <button type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+        <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="ws-opening" aria-labelledby="ws-title">
+      <div class="ws-scene">
+        <picture class="ws-photo ws-photo-dark">
+          <source media="(max-width: 640px)" srcset="/assets/launch-workshop-mobile.webp" width="840" height="630">
+          <img src="/assets/launch-workshop.webp" width="1800" height="675" alt="A deep-brown hand steadies two sketched bottle cards beside miniature wire akhs at a wooden workbench." fetchpriority="high">
+        </picture>
+        <picture class="ws-photo ws-photo-light">
+          <source media="(max-width: 640px)" srcset="/assets/launch-workshop-light-mobile.webp" width="840" height="630">
+          <img src="/assets/launch-workshop-light.webp" width="1800" height="675" alt="A deep-brown hand steadies two sketched bottle cards beside miniature wire akhs at a wooden workbench.">
+        </picture>
+      </div>
+      <div class="wrap ws-opening-inner">
+        <div class="ws-intro">
+          <h1 id="ws-title">Give your project a crew.</h1>
+          <p>Build a circle of AI akhs around your shop, app or document. Pick their roles and tools, give them a job, and check what comes back.</p>
+          <div class="ws-actions">
+            <a class="ws-button" href="/start/">Read the setup guide</a>
+            <a href="#assignment">Watch a real edit <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="assignment" class="wrap ws-assignment" aria-labelledby="ws-assignment-title">
+      <header class="ws-section-head">
+        <p class="ws-label">Recorded assignment · Bagoga Scents</p>
+        <h2 id="ws-assignment-title">Two roll-ons.<br>Still $6 each.</h2>
+        <p>The shop owner wanted customers to tell the two small roll-ons apart at a glance.</p>
+      </header>
+      <div class="ws-evidence">
+        <figure class="ws-film">
+          <video controls playsinline preload="none" width="1600" height="784" poster="/assets/bagoga.jpg" aria-label="Bagoga Scents local storefront edit" aria-describedby="ws-film-caption">
+            <source src="/assets/bagoga.mp4" type="video/mp4">
+          </video>
+          <figcaption id="ws-film-caption"><span>33 seconds · Silent recording</span><a href="/assets/bagoga.mp4">Open the full-size video</a></figcaption>
+        </figure>
+        <div class="ws-check">
+          <dl>
+            <div><dt>The request</dt><dd>Give the 3 mL and 5 mL options distinct bottle drawings, label both “Small roll-on” and keep each at $6.</dd></div>
+            <div><dt>The owner’s check</dt><dd>After Bagoga Web Akh edits the picker, the owner switches sizes and reloads the local preview. Both drawings are there, and both prices still read $6.</dd></div>
+          </dl>
+          <figure>
+            <img src="/assets/bagoga-sizes.jpg" width="440" height="86" alt="The two Small roll-on choices show distinct bottle shapes for 3 mL and 5 mL." loading="lazy">
+            <figcaption>Detail from the recorded local preview.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="ws-studio" aria-labelledby="ws-studio-title">
+      <div class="wrap ws-studio-inner">
+        <figure>
+          <img src="/assets/workspace.jpg" width="1800" height="1125" alt="An Akh Studio conversation about a design review, with Writing and Research listed in the circle." loading="lazy">
+          <figcaption>A separate example of a project conversation in Akh Studio.</figcaption>
+        </figure>
+        <div>
+          <p class="ws-label">The workspace</p>
+          <h2 id="ws-studio-title">Set the job.<br>Review the work.</h2>
+          <p>Give each akh a role, choose its model and allowed tools, and talk directly or in a group. Your host stores the workspace. A paired iPhone can reach that host to review replies.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap ws-start" aria-labelledby="ws-start-title">
+      <h2 id="ws-start-title">Start with one job you can check.</h2>
+      <div class="ws-ways">
+        <article>
+          <h3>Run it on your computer</h3>
+          <p>Local setup requires an invitation to the private AkhBot repository. You supply the model connection.</p>
+          <a class="ws-button" href="/start/">Read the setup guide</a>
+        </article>
+        <article>
+          <h3>Apply for the hosted pilot</h3>
+          <p>Tell us about your first job. Applying is free. The proposed Standard plan is $29 USD per month, with model charges separate.</p>
+          <a class="ws-button ws-button-outline" href="/#pilot">Apply for the hosted pilot</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ws-footer">
+    <nav class="wrap" aria-label="Footer">
+      <a href="/versions/">All versions</a>
+      <a href="https://github.com/noobianlabs/akhbot">AkhBot on GitHub (invite required)</a>
+    </nav>
+  </footer>
+</body>
+</html>

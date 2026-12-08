@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Akh Handoff — Give it a job. Get it back.</title>
+  <meta name="description" content="Akh is a workspace for a circle of AI assistants. Give an akh a clear job, then inspect what comes back.">
+  <link rel="icon" type="image/svg+xml" href="/assets/akh-handoff-198bd28a.svg">
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="./handoff.css">
+  <script src="./handoff.js" defer></script>
+</head>
+<body class="handoff-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="handoff-header">
+    <nav class="wrap handoff-nav" aria-label="Main navigation">
+      <a class="handoff-brand" href="/" aria-label="Akh">
+        <svg viewBox="0 0 150 40" width="150" height="40" aria-hidden="true" focusable="false"><use href="/assets/akh-lockup.svg#lockup"></use></svg>
+      </a>
+      <div class="theme-control" role="group" aria-label="Color theme" hidden>
+        <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
+        <button type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+      </div>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="wrap handoff-hero" aria-labelledby="handoff-title">
+      <div class="handoff-intro">
+        <h1 id="handoff-title">Give it a job.<br>Get it back.</h1>
+        <div>
+          <p>Akh is a workspace for your circle of AI assistants. Give an akh a job on your shop, app, or document, then inspect what comes back.</p>
+          <div class="handoff-actions">
+            <a class="button" href="/start/">Read the setup guide</a>
+            <a class="button secondary" href="#proof">See the real handoff</a>
+          </div>
+        </div>
+      </div>
+
+      <section class="handoff-stage" aria-labelledby="stage-title">
+        <div class="handoff-stage-heading">
+          <h2 id="stage-title">Illustrated assignment</h2>
+          <button class="handoff-play" type="button" hidden>Play sequence</button>
+          <p><q>Build me ClickAkh, our open-source take on Clicky.</q></p>
+        </div>
+        <fieldset>
+          <legend class="visually-hidden">Choose an illustrated stage. Use the arrow keys to change stages.</legend>
+          <input class="visually-hidden" id="handoff-request" type="radio" name="handoff-stage" aria-describedby="description-receive" checked>
+          <input class="visually-hidden" id="handoff-build" type="radio" name="handoff-stage" aria-describedby="description-build">
+          <input class="visually-hidden" id="handoff-review" type="radio" name="handoff-stage" aria-describedby="description-review">
+          <div class="handoff-choices">
+            <label for="handoff-request">Request</label>
+            <label for="handoff-build">Build</label>
+            <label for="handoff-review">Review</label>
+          </div>
+          <div class="handoff-canvas" aria-live="polite" aria-atomic="true">
+          <figure class="handoff-pose handoff-receive">
+            <svg viewBox="0 0 360 152" aria-hidden="true" focusable="false">
+                <path class="pose-guide" d="M20 135H340m-40-15v15m-60-8v8M60 120v15"/>
+                <g class="pose-bot">
+                  <circle cx="124" cy="33" r="15"/>
+                  <path d="M121 49l-12 44m9-36-24 20 8 12m7 4-24 21-8 21H63m46-42 19 21 12 21h15"/>
+                  <path d="M118 57l21 18"/>
+                  <path class="pose-reach" d="M139 75l31-9 8-7"/>
+                  <path class="pose-joints" d="M139 75h.01M109 93h.01M128 114h.01"/>
+                </g>
+                <g class="pose-prop pose-request">
+                  <path d="M178 31h52v28h-52z"/>
+                  <path d="M187 40h33m-33 9h24"/>
+                </g>
+                <path class="pose-owner" d="M334 45h-66l-23-11-16 8m105 9h-65l-22 3-17-5"/>
+              </svg>
+            <figcaption id="description-receive"><strong>Request.</strong> Give an akh a brief and say what a good result looks like.</figcaption>
+          </figure>
+          <figure class="handoff-pose handoff-build">
+            <svg viewBox="0 0 360 152" aria-hidden="true" focusable="false">
+                <path class="pose-guide" d="M20 135H340m-40-15v15m-60-8v8M60 120v15"/>
+                <path class="pose-bench" d="M167 96h132m-116 0v38m99-38v38m-100-13h101"/>
+                <g class="pose-bot">
+                  <circle cx="137" cy="48" r="15"/>
+                  <path d="M128 62l-27 24m0 0-22 20-6 29H58m43-49 28 21 11 28h15m-28-69 19 22 35-1"/>
+                  <path class="pose-joints" d="M101 86h.01M146 88h.01M129 107h.01"/>
+                </g>
+                <g class="pose-prop">
+                  <path d="M216 64l31 15-31 16-31-16z"/>
+                  <path d="M185 79h62m-31-15v31"/>
+                </g>
+                <g class="pose-tool">
+                  <path class="pose-bot" d="M131 66l23-15 35 3"/>
+                  <path class="pose-handle" d="M184 53h23l9 8v3"/>
+                </g>
+              </svg>
+            <figcaption id="description-build"><strong>Build.</strong> The akh works with the model and tools you’ve allowed.</figcaption>
+          </figure>
+          <figure class="handoff-pose handoff-review">
+            <svg viewBox="0 0 360 152" aria-hidden="true" focusable="false">
+                <path class="pose-guide" d="M20 135H340m-40-15v15m-60-8v8M60 120v15"/>
+                <g class="pose-bot">
+                  <circle cx="135" cy="33" r="15"/>
+                  <path d="M132 49l-13 44m10-36-28 17-10 19m28 0-27 20-18 22H60m59-42 31 18 16 24h16"/>
+                  <path class="pose-joints" d="M119 93h.01M150 111h.01"/>
+                </g>
+                <g class="pose-handoff">
+                  <path class="pose-bot" d="M129 57l31 18 39-5 19 2"/>
+                  <g class="pose-prop">
+                    <path d="M209 39l31 15-31 15-31-15z"/>
+                    <path d="M178 54h62m-31-15v30"/>
+                  </g>
+                </g>
+                <path class="pose-owner" d="M336 74h-53l-20-10-20 7 7 7 29 7h57"/>
+              </svg>
+            <figcaption id="description-review"><strong>Review.</strong> Open what came back, check it yourself, and decide what’s ready.</figcaption>
+          </figure>
+          </div>
+        </fieldset>
+      </section>
+    </section>
+
+    <section class="handoff-section" id="proof" tabindex="-1" aria-labelledby="proof-title">
+      <div class="wrap">
+        <div class="handoff-section-intro">
+          <p class="handoff-label">Recorded project · Bagoga Scents</p>
+          <h2 id="proof-title">The owner checked both bottles.</h2>
+          <p>The owner asked Bagoga Web Akh to draw distinct 3 mL and 5 mL roll-ons and keep their prices. In the recording, the owner switches sizes and reloads the local storefront preview.</p>
+        </div>
+        <div class="handoff-proof">
+          <figure>
+            <video controls playsinline preload="none" poster="/assets/bagoga.jpg" aria-label="Bagoga Scents storefront edit">
+              <source src="/assets/bagoga.mp4" type="video/mp4">
+              <a href="/assets/bagoga.mp4">Open the Bagoga recording</a>
+            </video>
+            <figcaption>33 seconds · Silent recording · <a href="/assets/bagoga.mp4">Open full-size video</a></figcaption>
+          </figure>
+          <figure class="handoff-picker">
+            <figcaption><strong>3 mL · $6</strong><strong>5 mL · $6</strong></figcaption>
+            <img src="/assets/bagoga-sizes.jpg" alt="Storefront picker showing the two distinct roll-on drawings" width="440" height="86" loading="lazy">
+            <a href="/assets/bagoga-sizes.jpg">Open size-picker image</a>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap handoff-section handoff-workspace" aria-labelledby="workspace-title">
+      <div class="handoff-workspace-intro">
+        <h2 id="workspace-title">A circle with jobs to do.</h2>
+        <p>Give each akh a role, a model, and allowed tools. Work one-to-one or bring a few akhs into a group conversation. The host stores your workspace, and a paired iPhone can review replies while it can reach that host.</p>
+      </div>
+      <figure>
+        <a href="/assets/workspace.jpg"><img src="/assets/workspace.jpg" alt="Open the full-size Akh Studio sample conversation" width="1800" height="1125" loading="lazy"></a>
+        <figcaption>Sample Akh Studio conversation with writing and research akhs.</figcaption>
+      </figure>
+      <figure class="handoff-workshop">
+        <picture class="handoff-workshop-dark">
+          <source media="(max-width: 640px)" srcset="/assets/launch-workshop-mobile.webp" width="840" height="630">
+          <img src="/assets/launch-workshop.webp" alt="" width="1800" height="675" loading="lazy">
+        </picture>
+        <picture class="handoff-workshop-light">
+          <source media="(max-width: 640px)" srcset="/assets/launch-workshop-light-mobile.webp" width="840" height="630">
+          <img src="/assets/launch-workshop-light.webp" alt="" width="1800" height="675" loading="lazy">
+        </picture>
+        <figcaption>Artwork inspired by Akh’s Pocket World.</figcaption>
+      </figure>
+    </section>
+
+    <section class="handoff-section handoff-start" aria-labelledby="start-title">
+      <div class="wrap">
+        <h2 id="start-title">Start with work you can check.</h2>
+        <div class="handoff-start-grid">
+          <div>
+            <h3>Run Akh locally</h3>
+            <p>Use your own computer and model connection. Setup requires an invitation to the private <a href="https://github.com/noobianlabs/akhbot">AkhBot repository</a>.</p>
+            <a class="button" href="/start/">Read the local setup guide</a>
+          </div>
+          <div>
+            <h3>Apply for a hosted workspace</h3>
+            <p>Bring your own model connection. Applying is free. The proposed Standard price is <strong>$29 USD per workspace per month</strong>, with model charges separate.</p>
+            <a class="button secondary" href="/#pilot">Apply for the hosted pilot</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="handoff-footer">
+    <div class="wrap">
+      <a href="/versions/">All homepage versions</a>
+      <a href="https://github.com/noobianlabs/akh-website">Website on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

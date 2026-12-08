@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="robots" content="noindex">
+  <title>Project Desk — Akh</title>
+  <meta name="description" content="Bring a project to Akh, a workspace for your circle of AI assistants. Give an akh a brief and review the work yourself.">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/akh-handoff-198bd28a.svg">
+  <link rel="preload" href="/assets/fonts/archivo-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/versions/project-desk/desk.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="wrap desk-nav" aria-label="Main navigation">
+      <a class="brand" href="/versions/project-desk/" aria-label="Akh">
+        <svg width="135" height="36" viewBox="0 0 150 40" fill="currentColor" aria-hidden="true" focusable="false">
+          <use href="/assets/akh-lockup.svg#lockup"></use>
+        </svg>
+      </a>
+      <div class="desk-nav-links">
+        <a href="#storefront">Storefront demo</a>
+        <a href="#get-started">Get started</a>
+      </div>
+      <div class="theme-control" role="group" aria-label="Color theme" hidden>
+        <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
+        <button type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="wrap desk-intro" aria-labelledby="desk-title">
+      <div class="desk-lead">
+        <p class="desk-label">Akh Project Desk</p>
+        <h1 id="desk-title">Put a project on the desk.</h1>
+        <p>Akh is a workspace for your circle of AI assistants. Set the brief, choose who works on it, and review what comes back.</p>
+        <div class="desk-actions">
+          <a class="button" href="#storefront">Watch a real edit <span aria-hidden="true">↓</span></a>
+          <a class="desk-link" href="/#pilot">Apply for the pilot <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <figure class="desk-screen">
+        <figcaption class="desk-screen-heading">
+          <span><strong>Studio</strong><span class="desk-screen-type">Sample conversation</span></span>
+          <a class="desk-link" href="/assets/workspace.jpg">Enlarge screenshot <span aria-hidden="true">↗</span></a>
+        </figcaption>
+        <img src="/assets/workspace.jpg" width="1800" height="1125" alt="Akh’s Studio conversation about planning an onboarding review, with Writing and Research in the sidebar." fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="wrap desk-assignment" aria-labelledby="assignment-title">
+      <div class="desk-assignment-intro">
+        <p class="desk-label">From the Studio conversation</p>
+        <h2 id="assignment-title">A brief and a handoff.</h2>
+      </div>
+      <dl class="desk-assignment-parts">
+        <div>
+          <dt>Project brief</dt>
+          <dd><q>Help me plan a 30-minute review for the new onboarding flow.</q></dd>
+        </div>
+        <div>
+          <dt>Handoff for review</dt>
+          <dd>Studio breaks the meeting into three parts and drafts a note for the invite. The project owner can read the plan before sharing it.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="storefront" class="desk-band" aria-labelledby="storefront-title">
+      <div class="wrap desk-demo">
+        <div class="desk-demo-media">
+          <p class="desk-label">Bagoga Scents · Recorded project</p>
+          <h2 id="storefront-title">Check the edit in the storefront.</h2>
+          <figure>
+            <video controls playsinline preload="none" poster="/assets/bagoga.jpg" width="1600" height="784" aria-label="Bagoga Scents storefront edit" aria-describedby="storefront-caption">
+              <source src="/assets/bagoga.mp4" type="video/mp4">
+              <a href="/assets/bagoga.mp4">Open the Bagoga Scents video</a>
+            </video>
+            <figcaption id="storefront-caption" class="desk-media-caption">
+              <span>33 seconds · Silent recording</span>
+              <a class="desk-link" href="/assets/bagoga.mp4">Open full-size recording <span aria-hidden="true">↗</span></a>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="desk-review">
+          <h3>What the owner checked</h3>
+          <p>The brief called for two distinct bottle drawings, a shared “Small roll-on” label, and the same price for both sizes.</p>
+          <p>The owner switches between 3 mL and 5 mL, then reloads the local preview. The drawings still differ, and each size still shows $6.</p>
+          <figure class="desk-picker">
+            <figcaption>3 mL · $6 <span aria-hidden="true">/</span> 5 mL · $6</figcaption>
+            <a class="desk-link" href="/assets/bagoga-sizes.jpg">
+              <img src="/assets/bagoga-sizes.jpg" width="440" height="86" alt="The size picker shows a different bottle illustration for each size." loading="lazy">
+              Enlarge the size picker <span aria-hidden="true">↗</span>
+            </a>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="get-started" class="wrap desk-start" aria-labelledby="start-title">
+      <div class="desk-start-intro">
+        <div>
+          <p class="desk-label">Getting started</p>
+          <h2 id="start-title">Bring one job you can review.</h2>
+        </div>
+        <ol class="desk-checklist">
+          <li><strong>Write the brief.</strong> Pick a shop, app, or document and say what you want to change.</li>
+          <li><strong>Choose your akh.</strong> Set its role, model, and allowed tools. Work in a direct chat or a group conversation.</li>
+          <li><strong>Review the handoff.</strong> Open the result, check it against your brief, and decide what’s ready.</li>
+        </ol>
+      </div>
+      <figure class="desk-workshop">
+        <picture class="desk-workshop-dark">
+          <source media="(max-width: 640px)" srcset="/assets/launch-workshop-mobile.webp" width="840" height="630">
+          <img src="/assets/launch-workshop.webp" width="1800" height="675" alt="" loading="lazy">
+        </picture>
+        <picture class="desk-workshop-light">
+          <source media="(max-width: 640px)" srcset="/assets/launch-workshop-light-mobile.webp" width="840" height="630">
+          <img src="/assets/launch-workshop-light.webp" width="1800" height="675" alt="" loading="lazy">
+        </picture>
+        <figcaption class="desk-media-caption">Illustration inspired by Akh’s Pocket World</figcaption>
+      </figure>
+      <div class="desk-options">
+        <section>
+          <h3>Run it locally</h3>
+          <p>Your computer stores the workspace. Bring your own model connection and an invitation to the private AkhBot repository. A paired iPhone can review replies when it can reach your host.</p>
+          <a class="desk-link" href="/start/">Read the local setup guide <span aria-hidden="true">↗</span></a>
+        </section>
+        <section>
+          <h3>Apply to the hosted pilot</h3>
+          <p>Bring your own model connection. Applying is free. The proposed Standard price is $29 USD per month, with model charges separate.</p>
+          <a class="button" href="/#pilot">Apply for the hosted pilot <span aria-hidden="true">↗</span></a>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap desk-footer">
+      <a class="desk-link" href="/versions/">← Compare homepage versions</a>
+      <a class="desk-link" href="https://github.com/noobianlabs/akh-website">Website on GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>

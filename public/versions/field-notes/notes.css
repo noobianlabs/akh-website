@@ -1,0 +1,203 @@
+.notes-masthead,
+.site-footer .notes-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem 1.25rem;
+  min-height: 64px;
+}
+
+.notes-opening,
+.notes-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(1.5rem, 4vw, 4.75rem);
+  align-items: start;
+}
+
+.notes-opening {
+  padding-block: clamp(2.5rem, 7vw, 7rem);
+}
+
+.notes-lead h1 {
+  max-width: 9ch;
+  margin-block: .65rem 1.25rem;
+  font-size: clamp(3rem, 6.65vw, 7.5rem);
+  font-weight: 850;
+  letter-spacing: -.045em;
+  line-height: .96;
+}
+
+.notes-lead > p:last-of-type {
+  max-width: 32ch;
+  font-size: clamp(1.05rem, 1.55vw, 1.35rem);
+}
+
+.notes-lead .button { margin-top: 1.4rem; }
+
+.notes-label {
+  color: var(--muted);
+  font-size: .8rem;
+  font-weight: 750;
+  letter-spacing: .045em;
+  line-height: 1.4;
+}
+
+.notes-sheet {
+  margin-top: clamp(0rem, 2vw, 2rem);
+  border-top: 2px solid var(--ink);
+  background: var(--raised);
+  padding: clamp(1rem, 3vw, 2.25rem);
+}
+
+.notes-sheet-header {
+  padding-bottom: .85rem;
+  border-bottom: 1px solid var(--control-line);
+}
+
+.notes-sheet-header h2 {
+  margin-top: .35rem;
+  font-size: clamp(1.8rem, 3.15vw, 3.35rem);
+}
+
+.notes-brief {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.8fr);
+  gap: .5rem 1.2rem;
+  padding-block: 1.1rem;
+}
+
+.notes-brief h3 span {
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.notes-brief p {
+  font-size: clamp(1rem, 1.8vw, 1.4rem);
+  font-weight: 630;
+  line-height: 1.32;
+}
+
+.notes-evidence {
+  border-top: 1px solid var(--line);
+  padding-top: .85rem;
+}
+
+.notes-annotations {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: .3rem;
+  color: var(--muted);
+  font-size: .8rem;
+  font-weight: 700;
+}
+
+.notes-annotations span {
+  display: block;
+  padding-bottom: .25rem;
+  border-bottom: 1px solid var(--control-line);
+}
+
+.notes-evidence img,
+.notes-recording video { width: 100%; height: auto; }
+
+.notes-evidence a {
+  display: block;
+  font-size: .875rem;
+  font-weight: 650;
+}
+
+.notes-evidence a > span {
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  min-height: 44px;
+}
+
+.notes-evidence figcaption { margin-bottom: .85rem; }
+
+.notes-margin {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .75rem 1.25rem;
+  margin: 0;
+  padding-top: .85rem;
+  border-top: 1px solid var(--control-line);
+}
+
+.notes-margin dt { font-weight: 750; }
+.notes-margin dd { margin: .25rem 0 0; color: var(--muted); }
+.notes-margin strong { color: var(--ink); }
+
+.notes-recording {
+  border-block: 1px solid var(--line);
+  background: var(--raised);
+  padding-block: clamp(2.5rem, 6vw, 6rem);
+}
+
+.notes-spread { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); }
+
+.notes-spread h2,
+.notes-next h2 {
+  margin-block: .55rem 1rem;
+  font-size: clamp(2rem, 4.35vw, 4.75rem);
+}
+
+.notes-spread p:last-child,
+.notes-next > p,
+.notes-paths p { max-width: 48ch; color: var(--muted); }
+
+.notes-recording video { background: #121212; }
+
+.notes-caption,
+.site-footer .notes-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
+  align-items: center;
+  font-size: .875rem;
+}
+
+.notes-caption { color: var(--muted); }
+.notes-caption a,
+.notes-footer a,
+.notes-paths a:not(.button) {
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  min-height: 44px;
+  font-weight: 650;
+}
+
+.notes-next { padding-block: clamp(2.5rem, 6vw, 6rem); }
+
+.notes-paths {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.35rem 2rem;
+  margin-top: 1.5rem;
+}
+
+.notes-paths > div {
+  border-top: 1px solid var(--control-line);
+  padding-top: 1rem;
+}
+
+.notes-paths p { margin-block: .55rem .75rem; }
+
+@media (max-width: 760px) {
+  .notes-opening,
+  .notes-spread { grid-template-columns: minmax(0, 1fr); }
+
+  .notes-sheet { margin: 0; }
+}
+
+@media (max-width: 480px) {
+  .notes-masthead .brand svg { width: 112px; height: auto; }
+
+  .notes-brief,
+  .notes-margin,
+  .notes-paths { grid-template-columns: minmax(0, 1fr); }
+}
